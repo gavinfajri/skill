@@ -3,3 +3,262 @@ https://github.com/satyaxbt/reel-skills
 https://github.com/bangtutorial/bang-motion
 https://github.com/fahniazz/claude-shorts-skills
 https://github.com/dropjoin/bebas-render-muse
+
+
+CARA BIKIN VIDEO KISAH ISLAMI PAKAI AI
+======================================
+
+26 Des 2026 · Bang Pateng
+
+Ini cara saya bikin video kisah Islami 2 menit, dari cari hadis sampai upload. Kamu cukup bikin 3 gambar dan 1 video AI, lalu gabungkan dengan suaramu sendiri di CapCut.
+
+YANG PERLU DISIAPKAN
+====================
+
+Enam alat ini yang saya pakai. Batas dan paketnya bisa berubah, jadi cek lagi di aplikasinya.
+
+- Claude: Riset kisah, naskah, prompt, waktu tiap adegan, subtitle, caption. Hasilnya tetap kamu cek sendiri, terutama hadisnya
+- Google Flow: Gambar tokoh, storyboard, cover. Tanpa paket berbayar pun ada jatah gambar harian
+- Muse (Meta): Video, suara tokoh, efek suara. Satu klip maksimal 30 detik. Video lebih panjang dirangkai dari beberapa adegan
+- ElevenLabs: Narasi pakai suara sendiri. Kloning suara instan dan izin komersial mulai dari paket Starter
+- Gemini: Musik latar. Bisa instrumental, sampai 3 menit, untuk usia 18 tahun ke atas. Durasi panjang dibuka mulai dari pelanggan berbayar
+- CapCut: Menggabungkan semuanya. Impor subtitle SRT cuma bisa di desktop dan web
+
+Mau lebih hemat? Narasi bisa kamu rekam sendiri pakai HP di ruangan yang sepi. ElevenLabs tidak wajib.
+
+ATURAN YANG SAYA PEGANG
+=======================
+
+Ini urusan agama, jadi isinya harus benar dulu, baru bagus.
+
+- Hadisnya dibaca sendiri. AI bisa salah nomor atau mengarang isi. Buka hadisnya di sunnah.com atau hadeethenc.com, baca sampai habis, lalu cek derajatnya. Kalau ragu, tanya ustaz.
+- Allah, malaikat dan Rasulullah ﷺ tidak ditampilkan. Tidak ada sosok, tangan, bayangan, cahaya yang mewakili, atau suara. Sabda Rasulullah cukup disampaikan narator.
+- Wajah sahabat ditutup cahaya lembut. Ulama berbeda pendapat soal menampilkan sahabat. Saya pilih cara yang lebih hati-hati: badannya terlihat, wajahnya tidak.
+- Tokoh biasa atau tokoh perumpamaan boleh terlihat wajahnya.
+- Adegan tambahan diakui sebagai dramatisasi. Dialog yang tidak ada di hadis jangan ditulis seolah-olah bagian dari hadis.
+- Suara yang dikloning cuma suara sendiri. Jangan pakai suara ustaz, artis atau orang lain tanpa izin.
+
+LANGKAH-LANGKAHNYA
+==================
+
+Kerjakan urut dari 1 sampai 10. Semua prompt gambar dan video saya tulis dalam bahasa Inggris, tapi dialog tokohnya tetap bahasa Indonesia. Ganti bagian di dalam [kurung siku] dengan isi ceritamu.
+
+1. Pilih kisah dan cek hadisnya
+
+Cari kisah yang menjawab satu pertanyaan penonton, misalnya “Kenapa doaku belum dikabulkan?”. Catat tiga hal:
+
+- nomor hadis dan derajatnya
+- apa yang benar-benar ada di hadis
+- apa yang kamu tambahkan supaya adegannya hidup
+
+2. Tulis naskah 2 menit
+
+Patokan yang saya pakai:
+
+- Suara: sekitar 70% narator dan 30% dialog tokoh.
+- Jumlah kalimat: 10 sampai 12 kalimat narasi dan 5 sampai 7 dialog pendek.
+- 3 detik pertama: langsung ke momen paling kuat, tanpa salam pembuka atau perkenalan.
+- Penutup: satu kalimat atau pertanyaan yang mengajak penonton merenung.
+
+Jangan taruh narasi dan dialog di waktu yang sama. Pas tokoh bicara, narator diam.
+
+3. Rekam narasi dulu
+
+Rekam satu file untuk tiap kalimat, lalu catat durasinya. Narasi dibuat sebelum video supaya panjang adegannya mengikuti suara, bukan sebaliknya.
+
+Kalau pakai ElevenLabs, kloning suaramu dari rekaman bersih sekitar 1 sampai 2 menit, tanpa gema dan suara latar. Dengarkan hasilnya sampai habis, terutama nama orang dan istilah Arab.
+
+4. Bagi jadi adegan dengan waktu
+
+Buat 23 atau 24 adegan, masing-masing minimal 4 detik. Tiap adegan punya satu tempat, satu gerakan, dan salah satu dari ini: narasi, dialog, atau efek suara saja. Dialog harus selesai sekitar 1 detik sebelum gambar berganti.
+
+5. Bikin Gambar Tokoh di Google Flow
+
+Gambar ini jadi acuan supaya wajah dan baju tokoh sama terus. Pilih rasio 9:16.
+
+----- SALIN DARI SINI -----
+Cast line-up reference image, vertical 9:16. [3] separate Arab people standing side by side, full body, evenly spaced, true height differences, empty hands. From left to right: (1) [an Arab man about 40, messy dark hair, dusty beard, torn dark-green robe], facing the camera, [face clearly visible]. (2) [person 2: age, hair, clothes, expression], facing the camera, [face clearly visible]. (3) [person 3]. Plain neutral grey background, photorealistic, cinematic soft light. No text, no labels, no numbers, no logos, no watermark.
+----- SAMPAI SINI -----
+
+Untuk tokoh yang wajahnya ditutup cahaya, ganti [face clearly visible] dengan “only the face covered by the FACE LIGHT”, lalu tambahkan ini di akhir prompt:
+
+----- SALIN DARI SINI -----
+FACE LIGHT: a soft pale-white light, like gentle mist, that covers ONLY the face, from the forehead to the chin, so that no eyes, nose or mouth can be seen. The head cloth, neck, body, hands and clothes stay sharp and normally lit. No halo, no ring, no rays, no crown, no glowing body, no wings. It never means a prophet or an angel.
+----- SAMPAI SINI -----
+
+6. Bikin Storyboard di Google Flow
+
+Upload Gambar Tokoh, lalu tempel prompt ini. Kalau hasilnya berantakan, pecah jadi dua gambar.
+
+----- SALIN DARI SINI -----
+STORYBOARD: one image, a cinematic storyboard grid of [24] vertical 9:16 panels in [6] columns and [4] rows, photorealistic film stills of [one-line story]. Use the uploaded cast line-up: same faces, same bodies, same clothes. Every person is filmed from the front or at a three-quarter front angle, whole figure clear and well lit. Every person is Arab. Nothing modern in the ancient shots. God, angels and the Prophet Muhammad never appear in any form. Each panel has only a small label "SHOT 1" to "SHOT [24]", no other text.
+SHOT 1 [PLACE]: [camera angle]: [who does what].
+SHOT 2 [PLACE]: [camera angle]: [who does what].
+[continue to the last shot]
+----- SAMPAI SINI -----
+
+7. Bikin video di Muse
+
+Upload Gambar Tokoh dan Storyboard, minta rasio 9:16, lalu tempel prompt ini. Narator dan musik memang dilarang di sini, karena keduanya ditambah nanti di CapCut.
+
+----- SALIN DARI SINI -----
+Vertical 9:16 video, exactly 2 minutes. Photorealistic Islamic historical film. No text, no subtitles, no logos on screen.
+
+NO NARRATOR: no voice-over at all. Shots marked (narration space) have no voice, only soft sound effects. NO MUSIC of any kind.
+
+VOICE LOCK: one person, one voice, the same from the first line to the last. [Name 1]'s voice: [a man about 40, hoarse mid-low tone, tired], speaking Indonesian. [Name 2]'s voice: [description], speaking Indonesian. Each line is said once and ends about one second before the cut. In every other shot every mouth stays closed.
+
+REFERENCE IMAGES: the first image is the cast line-up, match every body, outfit and face exactly. The second image is the storyboard, use it only for places, light and camera angles. Never show either image in the video.
+
+FACING THE CAMERA: every person is filmed from the front or three-quarter front, whole figure clear. When someone walks, they walk toward the camera.
+
+SACRED RULE: God, angels and the Prophet Muhammad never appear in any form, no figure, no hand, no shadow, no voice. The words of the Prophet are never spoken by a character.
+
+STRICT RULES: same faces, bodies and clothes in every shot, no extra fingers, no morphing. Hard cuts on every timecode. Every person is Arab, ancient setting, nothing modern [except the last two shots].
+
+CHARACTERS: [Name 1: full description]. [Name 2: full description].
+
+SHOT 1 (0:00.0-0:04.5) [PLACE] [camera angle]: [action]. (narration space) SFX: [sound].
+SHOT 2 (0:04.5-0:09.1) [PLACE] [camera angle]: [action]. (narration space) SFX: [sound].
+SHOT 3 (0:09.1-0:13.8) [PLACE] [camera angle]: [action]. [Name 1] speaks, same voice as always, mood: [mood]: "[dialog bahasa Indonesia]" SFX: [sound].
+[continue to 2:00.0]
+----- SAMPAI SINI -----
+
+Pakai deskripsi tokoh yang sama persis dengan prompt Gambar Tokoh. Kalau ada wajah yang ditutup cahaya, tempel lagi teks FACE LIGHT di sini.
+
+Saya minta 2 menit sekaligus dalam satu prompt. Kalau Muse-mu tidak bisa, pecah jadi empat bagian 30 detik, dan ulangi semua aturan serta deskripsi tokoh di tiap bagian.
+
+8. Gabungkan di CapCut
+
+1. Buka proyek 9:16, lalu taruh video Muse mulai dari 0:00.
+2. Pasang tiap rekaman narasi di waktu adegannya.
+3. Atur suara Muse ke 50-60%, lalu naikkan ke 90-100% pas tokoh bicara.
+4. Tambahkan musik di 10-15% saja, supaya narasi tetap jelas.
+5. Pasang subtitle di sekitar sepertiga bawah layar.
+6. Tonton sampai habis pakai earphone sebelum diekspor.
+
+Prompt musik untuk Gemini, pilih yang instrumental:
+
+----- SALIN DARI SINI -----
+Calm, deep Arabic ambient background music, made only to sit under a spoken narration. Very slow, about 50 BPM. Only a soft breathy ney flute and a few sparse oud notes over a very faint low string pad. Long pauses. Strictly no drums, no beat, no choir, no vocals, no humming, no lyrics. Mood: [tense at the start, then slowly full of hope]. Fades out slowly. Length: 2 minutes.
+----- SAMPAI SINI -----
+
+9. Bikin cover
+
+Bikin gambarnya tanpa tulisan, lalu tambahkan judul sendiri di CapCut. Cukup beberapa kata yang besar, misalnya “DOANYA TERHALANG INI!”.
+
+----- SALIN DARI SINI -----
+Photorealistic cinematic movie-poster image, vertical 9:16. EXACTLY [ONE] person in the whole image: [description]. The uploaded line-up is only a reference for clothes and looks: leave out everyone not described here. In the front, huge and razor sharp: [one emotional object]. Behind it, large, [the person], facing the camera, [emotion]. In the back, [place] with blazing golden light. Teal-blue shadows against orange-gold light, floating golden dust. The top 42 percent of the image is only plain dark sky, kept free for a title. Never show the Prophet, God or an angel. No text, no letters, no logos, no watermark.
+----- SAMPAI SINI -----
+
+10. Upload dengan jujur
+
+Tulis sumber hadis di caption, lalu nyalakan label AI. Video realistis seperti ini memang diatur:
+
+- TikTok: wajib diberi label. Buka More options, lalu nyalakan AI-generated content.
+- Facebook dan Instagram: Meta bisa mewajibkan label AI untuk video yang tampak sangat realistis.
+- YouTube: di bagian Attributes, pilih Yes pada AI use.
+
+Kalau ada produk affiliate, tulis terang-terangan, misalnya “Konten afiliasi, saya bisa mendapat komisi dari pembelian”. Di TikTok, nyalakan juga pengungkapan konten komersial. Jangan bilang produknya berasal dari kisah atau membawa pahala.
+
+CONTOH JADI: DOA TERASA LAMBAT
+==============================
+
+Video ini menjawab satu pertanyaan: kenapa doa terasa lama dikabulkan? Isinya merangkai tiga hadis yang berbeda.
+
+- Dari hadis: Musafir berdebu yang doanya terhalang karena makanan, minuman dan pakaiannya haram (Muslim 1015)
+- Dari hadis: Doa dikabulkan selama orangnya tidak tergesa-gesa (Bukhari 6340)
+- Dari hadis: Doa yang tidak berisi dosa dan tidak memutus hubungan keluarga dibalas dengan satu dari tiga hal (Ahmad 11133)
+- Dramatisasi: Penjual gandum, penggali sumur, semua adegan pasar, dan musafir mengembalikan uangnya
+- Tokoh: Tiga tokoh perumpamaan, bukan sahabat, jadi wajahnya terlihat
+
+Beginilah pembagian waktunya di 39 detik pertama:
+
+- 0:00-0:09 (Narator): “Perjalanannya jauh. Tubuhnya penuh debu. Tangannya terangkat ke langit... tapi doanya terhalang.”
+- 0:09-0:14 (Musafir): “Ya Rabb... ya Rabb...”
+- 0:14-0:23 (Narator): “Rasulullah pernah menggambarkan musafir ini. Lelah, kusut, dan memohon sungguh-sungguh.”
+- 0:23-0:27 (Narator): “Jadi, apa yang menghalangi? Lihat isi tasnya.”
+- 0:27-0:33 (Penjual gandum): “Timbangannya kurang. Itu hak saya, Tuan!”
+- 0:33-0:39 (Musafir): “Diam saja. Yang penting aku untung.”
+
+Satu dialog di prompt Muse bentuknya seperti ini:
+
+----- SALIN DARI SINI -----
+SHOT 7 (0:27.5-0:33.2) [a grain stall in a shaded ancient Arab market, warm sun beams from the right] Medium, front view: the old grain seller and the traveller stand side by side at the stall facing us; the old grain seller points at an uneven hand scale held by the traveller. The old grain seller speaks. Voice, always the same: an old man about 65, thin, honest, gentle. Mood of this line only: worried, honest. Line: "Timbangannya kurang. Itu hak saya, Tuan!" SFX: a metal scale trembling.
+----- SAMPAI SINI -----
+
+Narasinya juga menyebut beberapa sebab dan ditutup dengan harapan. Doa yang terasa lama tidak otomatis berarti rezeki orangnya haram, dan penonton jangan sampai pulang dengan kesimpulan itu.
+
+CARA MINTA BANTUAN CLAUDE
+=========================
+
+Jujur saja, saya tidak menulis semua prompt itu sendirian. Claude membantu mencari hadis, menulis naskah dan prompt, menghitung waktu adegan, serta membuat subtitle dan caption. Saya yang menentukan arahnya, membuat gambar dan videonya, memeriksa hasil, lalu menggabungkannya.
+
+Kirim pesan pertama ini:
+
+----- SALIN DARI SINI -----
+Bantu saya bikin video kisah Islami 9:16 berdurasi 2 menit tentang [tema atau pertanyaan].
+
+Cari kisah dari hadis sahih. Buka sumbernya, beri nomor hadis dan link-nya, lalu pisahkan mana yang ada di hadis dan mana yang dramatisasi. Tunjukkan dulu ke saya sebelum menulis naskah.
+
+Aturan: Allah, malaikat dan Rasulullah tidak ditampilkan dan tidak bersuara. Wajah sahabat ditutup cahaya lembut. Semua tokoh menghadap kamera.
+----- SAMPAI SINI -----
+
+Setelah kamu cek hadisnya, lanjutkan dengan ini:
+
+----- SALIN DARI SINI -----
+Hadisnya sudah saya cek. Sekarang tulis naskahnya: sekitar 70% narasi dan 30% dialog tokoh, 10-12 kalimat narasi, 5-7 dialog pendek, dan momen paling kuat di 3 detik pertama. Narasi dan dialog jangan bertabrakan.
+----- SAMPAI SINI -----
+
+Kalau narasinya sudah direkam, kirim durasi tiap kalimat:
+
+----- SALIN DARI SINI -----
+Ini durasi tiap kalimat narasi saya: [1. 7,8 detik; 2. 6,5 detik; ...].
+
+Bagi videonya jadi 23-24 adegan dengan waktu yang pas, minimal 4 detik per adegan. Lalu buatkan prompt Gambar Tokoh, Storyboard, video Muse, musik dan cover, file subtitle SRT, serta caption yang mencantumkan sumber hadis.
+----- SAMPAI SINI -----
+
+Tempel juga template dari tutorial ini supaya formatnya sama.
+
+KESALAHAN YANG SERING TERJADI
+=============================
+
+Sebagian muncul waktu saya bikin delapan video, sebagian lagi saya cegah dari awal lewat prompt.
+
+- Suara narator menabrak dialog tokoh: Kosongkan narasi di waktu dialog. Kalau Muse bicara agak telat, geser narasinya
+- Tokoh membelakangi kamera: Tulis “facing the camera” di Gambar Tokoh, Storyboard dan prompt video, lalu buat ulang gambarnya dari awal
+- Wajah masih kelihatan di balik cahaya: Tebalkan cahayanya, dan tulis “no eyes, nose or mouth can be seen”
+- Tokoh lain ikut muncul di cover: Tulis jumlah orangnya, misalnya “EXACTLY ONE person”, dan “leave out everyone not described here”
+- Tokoh dari video lain yang keluar: Beri nomor tiap video dan samakan nomor filenya, karena Gambar Tokoh gampang tertukar
+- Suara tokoh berubah di tengah video: Tulis ulang deskripsi suara yang sama di setiap dialog
+- Judul cover menutupi kepala tokoh: Minta bagian atas gambar dikosongkan
+- Penonton mengira tokohnya Nabi: Hindari kata “Nabi” di cover yang ada orang berwajah cahaya
+- Gambar berganti tidak pas dengan narasi: Pakai rekaman per kalimat, jadi tinggal digeser satu-satu
+
+CEK SEBELUM UPLOAD
+==================
+
+- Hadisnya sudah saya baca sendiri, dan nomornya benar.
+- Tidak ada sosok atau suara Allah, malaikat dan Rasulullah.
+- Wajah dan baju tokoh sama dari awal sampai akhir.
+- Semua dialog terdengar utuh dan tidak menabrak narasi.
+- Subtitle tidak ada yang salah tulis.
+- Label AI menyala.
+- Sumber hadis ada di caption.
+- Keterangan afiliasi ada, kalau memasang produk.
+
+Mulai dari satu video dulu, jangan langsung delapan. Selamat mencoba, semoga jadi amal yang bermanfaat.
+
+SUMBER
+======
+
+Info alat dan aturan platform di atas dibaca pada akhir Desember 2026 dari halaman resminya:
+
+- Google Flow: gambar dan jatah harian: https://support.google.com/flow/answer/16729550?hl=en
+- Meta: Muse Video 2: https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/
+- ElevenLabs: paket: https://www.elevenlabs.io/pricing dan kloning suara: https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/instant-voice-cloning.mdx
+- Gemini: musik: https://gemini.google/ke/overview/music-generation/ dan Lyria 3 Pro: https://blog.google/innovation-and-ai/technology/ai/lyria-3-pro/
+- CapCut: impor subtitle: https://www.capcut.com/id-id/help/how-to-import-subtitles
+- Label AI: TikTok: https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content | Meta: https://www.meta.com/id-id/help/artificial-intelligence/1783222608822690/ | YouTube: https://support.google.com/youtube/answer/14328491?hl=en
+- TikTok: pengungkapan konten komersial: https://ads.tiktok.com/resources/help/article/how-to-turn-on-the-commercial-content-disclosure-setting-in-tiktok?lang=en
+- Hadis: Muslim 1015: https://www.sunnah.com/muslim:1015 | Bukhari 6340: https://sunnah.com/bukhari:6340 | Ahmad 11133: https://hadeethenc.com/en/browse/hadith/5100
